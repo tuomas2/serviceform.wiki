@@ -190,8 +190,7 @@ Now you need to set up your web server (https) to redirect connections to these 
     }
 
 With two app instances running simultaneously it is easy to do zero-downtime
-upgrades by performing upgrade, restartin first 1 and then second instance, one
-at a time.
+upgrades by restarting first 1 and then second instance, one at a time.
 
 .. _upgrading:
 
