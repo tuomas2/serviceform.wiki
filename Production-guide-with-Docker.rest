@@ -1,7 +1,3 @@
-=============================
-Production guide using Docker
-=============================
-
 Requirements
 ============
 
