@@ -105,4 +105,12 @@ Add urls that are specific to grappelli (optional), nested_admin, select2 and se
         url(r'', include('serviceform.serviceform.urls')),
     ]
 
+Background services
+===================
 
+In order to the system to work properly, you need to run few background services::
+
+    ./manage.py task_processor
+    ./manage.py send_emails
+
+In addition you might want to setup celery to run some tasks in serviceform.tasks but this is optional.
